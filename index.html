@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>Blood Donor Management System</title>     <link rel="stylesheet" href="style.css"> </head> <body>
+
+<header>
+    <h2>🩸 Blood Donor</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#donors">Find Donor</a>
+        <a href="#register">Register</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Donate Blood, Save Lives</h1>
+    <p>Your one donation can save someone's life.</p>
+    <a href="#register" class="btn">Become a Donor</a>
+    <a href="#donors" class="btn">Find Blood Donor</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Our Blood Donor Management System helps people find blood donors easily and quickly.</p>
+</section>
+
+<section id="register">
+    <h2>Donor Registration</h2>
+
+    <form id="donorForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <select id="blood" required>
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+
+        <input type="text" id="address" placeholder="Your Location" required>
+
+        <button type="submit">Register Now</button>
+    </form>
+</section>
+<section id="login">     <h2>Admin Login</h2>
+
+<form id="loginForm">
+    <input type="text" id="username" placeholder="Admin Username" required>
+
+    <input type="password" id="password" placeholder="Admin Password" required>
+
+    <button type="submit">Login</button>
+</form>
+
+<p id="loginMessage"></p>
+
+</section>
+<section id="dashboard">
+    <h2>Admin Dashboard</h2>
+
+<div class="dashboard-box">
+    <h3>Total Donors</h3>
+    <p id="totalDonors">0</p>
+</div>
+
+<div class="dashboard-box">
+    <h3>A+ Donors</h3>
+    <p id="aPositive">0</p>
+</div>
+
+<div class="dashboard-box">
+    <h3>B+ Donors</h3>
+    <p id="bPositive">0</p>
+</div>
+
+<div class="dashboard-box">
+    <h3>AB+ Donors</h3>
+    <p id="abPositive">0</p>
+</div>
+
+<div class="dashboard-box">
+    <h3>O+ Donors</h3>
+    <p id="oPositive">0</p>
+</div>
+
+</section>
+<section id="admin">
+    <h2>Admin Panel</h2>
+
+    <p>Manage Registered Blood Donors</p>
+    <button onclick="logoutAdmin()">Logout</button>
+
+    <button onclick="showAdmin()">View All Donors</button>
+
+    <div id="adminList"></div>
+</section>
+
+<section id="donors">
+    <select id="searchBlood">
+    <option value="">All Blood Groups</option>
+    <option>A+</option>
+    <option>A-</option>
+    <option>B+</option>
+    <option>B-</option>
+    <option>AB+</option>
+    <option>AB-</option>
+    <option>O+</option>
+    <option>O-</option>
+</select>
+
+<button onclick="searchDonors()">Search Donor</button>
+    <h2>Available Blood Donors</h2>
+    <div id="donorList">
+        <p>No donors registered yet.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Blood Donor Management System</p>
+    <p>Donate Blood, Save Life ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
